@@ -1,0 +1,152 @@
+.app-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 24px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.app-header {
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.timer {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 20px;
+  border-radius: 999px;
+  letter-spacing: 2px;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.center-screen {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+  max-width: 600px;
+}
+
+.center-screen h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.center-screen p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.icon-main {
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.5));
+}
+
+.icon-main.pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+.game-layout {
+  width: 100%;
+  height: 100%;
+  max-height: calc(100vh - 150px);
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.detector-section {
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--glass-shadow);
+  background: #000;
+}
+
+.hud-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.total-score-panel {
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+  flex: 1;
+}
+
+.total-score-panel h3 {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.total-value {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--accent-color);
+  text-shadow: 0 0 20px rgba(20, 184, 166, 0.4);
+}
+
+.final-score-text {
+  font-size: 1.5rem !important;
+}
+
+.final-score-text span {
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--accent-color);
+  display: block;
+  margin-top: 15px;
+  text-shadow: 0 0 30px rgba(20, 184, 166, 0.6);
+}
+
+@media (max-width: 1024px) {
+  .game-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: min-content 1fr;
+    overflow-y: auto;
+  }
+
+  .hud-section {
+    flex-direction: row;
+  }
+
+  .app-container {
+    height: auto;
+    min-height: 100vh;
+  }
+}
